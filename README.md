@@ -5,7 +5,7 @@
 ## 🚀 Sobre Mim
 Sou um **Desenvolvedor Full Stack** focado em criar soluções eficientes. Tenho experiência com tecnologias modernas para o desenvolvimento de aplicações web completas, do frontend ao backend.
 
-- 🌱 Atualmente estou a aprimorar os meus conhecimentos em Node.js e Python.
+- 🌱 Atualmente estou a aprimorar os meus conhecimentos em JavaScript, React, Node.js e Python.
 - 💡 Acredito que um bom código é aquele que resolve problemas reais de forma simples e legível.
 
 ## 💻 Tech Stack
